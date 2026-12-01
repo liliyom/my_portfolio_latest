@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Liliyom</title>
+  <meta name="description" content="Machine learning, NLP and web projects built by Liliyom.">
+  <meta name="theme-color" content="#111a2e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=tech">
+  <link rel="icon" href="assets/liliyom.jpg">
+</head>
+<body class="">
+  <div class="curtain" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Liliyom<span>.</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow reveal">Projects</p>
+        <h1 class="reveal">Things I've built</h1>
+        <p class="lead reveal" style="--d:.1s">From NLP grading to agent workflows, each project goes from data to a working, deployable app.</p>
+      </div>
+    </section>
+    <section style="padding-bottom:10vh">
+      <div class="wrap">
+        <article class="case" id="answer-scoring">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NLP illustration">
+  <defs>
+    <linearGradient id="cans0-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <radialGradient id="cans0-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="cans0-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#cans0-bg)"/>
+  <rect width="800" height="500" fill="url(#cans0-grid)"/>
+  <rect width="800" height="500" fill="url(#cans0-lt)"/>
+<rect x="90" y="150" width="210" height="10" rx="5" fill="#fff" fill-opacity=".75"><animate attributeName="width" values="0;210;210" keyTimes="0;.4;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="90" y="184" width="170" height="10" rx="5" fill="#fff" fill-opacity=".75"><animate attributeName="width" values="0;170;170" keyTimes="0;.4;1" dur="5s" begin="0.15s" repeatCount="indefinite"/></rect><rect x="90" y="218" width="230" height="10" rx="5" fill="#fff" fill-opacity=".75"><animate attributeName="width" values="0;230;230" keyTimes="0;.4;1" dur="5s" begin="0.3s" repeatCount="indefinite"/></rect><rect x="90" y="252" width="140" height="10" rx="5" fill="#fff" fill-opacity=".75"><animate attributeName="width" values="0;140;140" keyTimes="0;.4;1" dur="5s" begin="0.44999999999999996s" repeatCount="indefinite"/></rect><rect x="90" y="286" width="190" height="10" rx="5" fill="#fff" fill-opacity=".75"><animate attributeName="width" values="0;190;190" keyTimes="0;.4;1" dur="5s" begin="0.6s" repeatCount="indefinite"/></rect><rect x="500" y="150" width="190" height="10" rx="5" fill="#fff" fill-opacity=".45"><animate attributeName="width" values="0;190;190" keyTimes="0;.45;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></rect><rect x="500" y="184" width="220" height="10" rx="5" fill="#fff" fill-opacity=".45"><animate attributeName="width" values="0;220;220" keyTimes="0;.45;1" dur="5s" begin="0.55s" repeatCount="indefinite"/></rect><rect x="500" y="218" width="150" height="10" rx="5" fill="#fff" fill-opacity=".45"><animate attributeName="width" values="0;150;150" keyTimes="0;.45;1" dur="5s" begin="0.7s" repeatCount="indefinite"/></rect><rect x="500" y="252" width="200" height="10" rx="5" fill="#fff" fill-opacity=".45"><animate attributeName="width" values="0;200;200" keyTimes="0;.45;1" dur="5s" begin="0.85s" repeatCount="indefinite"/></rect><rect x="500" y="286" width="120" height="10" rx="5" fill="#fff" fill-opacity=".45"><animate attributeName="width" values="0;120;120" keyTimes="0;.45;1" dur="5s" begin="1.0s" repeatCount="indefinite"/></rect><path d="M300 155 C 400 120, 420 200, 500 155" fill="none" stroke="#c7ecfd" stroke-width="1.5" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.35;.85;1" dur="5s" begin="1.0s" repeatCount="indefinite"/></path><path d="M310 189 C 400 160, 420 220, 500 223" fill="none" stroke="#c7ecfd" stroke-width="1.5" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.35;.85;1" dur="5s" begin="1.2s" repeatCount="indefinite"/></path><path d="M300 223 C 400 200, 420 240, 500 291" fill="none" stroke="#c7ecfd" stroke-width="1.5" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.35;.85;1" dur="5s" begin="1.4s" repeatCount="indefinite"/></path><path d="M310 257 C 400 240, 420 260, 500 189" fill="none" stroke="#c7ecfd" stroke-width="1.5" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.35;.85;1" dur="5s" begin="1.6s" repeatCount="indefinite"/></path><path d="M300 291 C 400 280, 420 280, 500 257" fill="none" stroke="#c7ecfd" stroke-width="1.5" stroke-dasharray="300" stroke-dashoffset="300"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.35;.85;1" dur="5s" begin="1.8s" repeatCount="indefinite"/></path><g transform="translate(400 400)"><circle r="44" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="6"/><circle r="44" fill="none" stroke="#c7ecfd" stroke-width="6" stroke-linecap="round" stroke-dasharray="276" stroke-dashoffset="276" transform="rotate(-90)"><animate attributeName="stroke-dashoffset" values="276;30;30;276" keyTimes="0;.5;.9;1" dur="5s" repeatCount="indefinite"/></circle><text y="7" text-anchor="middle" fill="#fff" font-family="Unbounded, sans-serif" font-size="20">fair</text></g>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">01</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">NLP</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">Final Year Project &middot; 2026</span>
+            <h2>Automatic Subjective Answer Scoring</h2>
+            <p class="lead">Grades descriptive answers by the semantic similarity of their sentence embeddings to a reference answer, so correct answers worded differently still earn fair marks.</p>
+            <dl><dt>Area</dt><dd>ML</dd><dt>Year</dt><dd>2026</dd></dl>
+            <ul class="tag-row"><li class="tag">NLP</li><li class="tag">Sentence embeddings</li><li class="tag">Semantic similarity</li><li class="tag">Python</li></ul>
+          </div>
+        </article>
+        <article class="case" id="job-agent">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Automation illustration">
+  <defs>
+    <linearGradient id="cjob1-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <radialGradient id="cjob1-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="cjob1-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#cjob1-bg)"/>
+  <rect width="800" height="500" fill="url(#cjob1-grid)"/>
+  <rect width="800" height="500" fill="url(#cjob1-lt)"/>
+<path id="cjob1-e0" d="M140 250 C 215.0 250, 215.0 160, 290 160" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite"><mpath href="#cjob1-e0"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle><path id="cjob1-e1" d="M140 250 C 215.0 250, 215.0 340, 290 340" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="0.3s" repeatCount="indefinite"><mpath href="#cjob1-e1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle><path id="cjob1-e2" d="M290 160 C 370.0 160, 370.0 250, 450 250" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite"><mpath href="#cjob1-e2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle><path id="cjob1-e3" d="M290 340 C 370.0 340, 370.0 250, 450 250" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="0.8999999999999999s" repeatCount="indefinite"><mpath href="#cjob1-e3"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle><path id="cjob1-e4" d="M450 250 C 525.0 250, 525.0 160, 600 160" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#cjob1-e4"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle><path id="cjob1-e5" d="M450 250 C 525.0 250, 525.0 340, 600 340" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="1.5s" repeatCount="indefinite"><mpath href="#cjob1-e5"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle><path id="cjob1-e6" d="M600 160 C 650.0 160, 650.0 250, 700 250" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"><mpath href="#cjob1-e6"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle><path id="cjob1-e7" d="M600 340 C 650.0 340, 650.0 250, 700 250" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle r="5" fill="#e0f2fe"><animateMotion dur="2.4s" begin="2.1s" repeatCount="indefinite"><mpath href="#cjob1-e7"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle><rect x="106" y="228" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></rect><circle cx="140" cy="250" r="6" fill="#fff"/><rect x="256" y="138" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="0.35s" repeatCount="indefinite"/></rect><circle cx="290" cy="160" r="6" fill="#fff"/><rect x="256" y="318" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="0.7s" repeatCount="indefinite"/></rect><circle cx="290" cy="340" r="6" fill="#fff"/><rect x="416" y="228" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="1.0499999999999998s" repeatCount="indefinite"/></rect><circle cx="450" cy="250" r="6" fill="#fff"/><rect x="566" y="138" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="1.4s" repeatCount="indefinite"/></rect><circle cx="600" cy="160" r="6" fill="#fff"/><rect x="566" y="318" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="1.75s" repeatCount="indefinite"/></rect><circle cx="600" cy="340" r="6" fill="#fff"/><rect x="666" y="228" width="68" height="44" rx="12" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".5"><animate attributeName="fill-opacity" values=".12;.35;.12" dur="2.4s" begin="2.0999999999999996s" repeatCount="indefinite"/></rect><circle cx="700" cy="250" r="6" fill="#fff"/>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">02</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">AUTOMATION</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">Agent workflow &middot; 2026</span>
+            <h2>AI Job Agent</h2>
+            <p class="lead">An n8n agent workflow that scores and ranks job postings against a resume and drafts tailored cover letters.</p>
+            <dl><dt>Area</dt><dd>Automation</dd><dt>Year</dt><dd>2026</dd></dl>
+            <ul class="tag-row"><li class="tag">n8n</li><li class="tag">TypeScript API</li><li class="tag">PostgreSQL</li><li class="tag">Docker</li></ul>
+          </div>
+        </article>
+        <article class="case" id="report-dashboard">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ML + Web illustration">
+  <defs>
+    <linearGradient id="crep2-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <radialGradient id="crep2-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="crep2-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#crep2-bg)"/>
+  <rect width="800" height="500" fill="url(#crep2-grid)"/>
+  <rect width="800" height="500" fill="url(#crep2-lt)"/>
+<g transform="translate(60 100)"><rect width="130" height="70" rx="10" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/><rect x="16" y="18" width="50" height="8" rx="4" fill="#fff" fill-opacity=".5"/><rect x="16" y="38" width="70" height="14" rx="5" fill="#fff" fill-opacity=".85"><animate attributeName="width" values="20;70;70" keyTimes="0;.3;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect></g><g transform="translate(210 100)"><rect width="130" height="70" rx="10" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/><rect x="16" y="18" width="50" height="8" rx="4" fill="#fff" fill-opacity=".5"/><rect x="16" y="38" width="78" height="14" rx="5" fill="#fff" fill-opacity=".85"><animate attributeName="width" values="20;78;78" keyTimes="0;.3;1" dur="6s" begin="0.2s" repeatCount="indefinite"/></rect></g><g transform="translate(360 100)"><rect width="130" height="70" rx="10" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/><rect x="16" y="18" width="50" height="8" rx="4" fill="#fff" fill-opacity=".5"/><rect x="16" y="38" width="86" height="14" rx="5" fill="#fff" fill-opacity=".85"><animate attributeName="width" values="20;86;86" keyTimes="0;.3;1" dur="6s" begin="0.4s" repeatCount="indefinite"/></rect></g>
+  <path d="M60 360 L130 330 L200 345 L270 290 L340 300 L410 250 L480 265 L480 440 L60 440 Z" fill="#fff" fill-opacity=".08"/>
+  <path d="M60 360 L130 330 L200 345 L270 290 L340 300 L410 250 L480 265" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-dasharray="600" stroke-dashoffset="600"><animate attributeName="stroke-dashoffset" values="600;0;0" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></path>
+  <path d="M480 265 L550 230 L620 215 L690 185 L760 170" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-dasharray="8 8" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.4;.5;1" dur="6s" repeatCount="indefinite"/></path>
+  <circle cx="270" cy="290" r="8" fill="#bae6fd"><animate attributeName="r" values="6;16;6" dur="1.6s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <circle cx="270" cy="290" r="5" fill="#fff"/>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">03</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">ML + WEB</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">Analytics app &middot; 2026</span>
+            <h2>AI Report Dashboard</h2>
+            <p class="lead">Turns an uploaded CSV into KPIs, a forecast and anomaly flags, with an LLM summary grounded in the computed totals so it never invents numbers.</p>
+            <dl><dt>Area</dt><dd>ML + Web</dd><dt>Year</dt><dd>2026</dd></dl>
+            <ul class="tag-row"><li class="tag">Forecasting</li><li class="tag">Anomaly detection</li><li class="tag">LLM API</li></ul>
+          </div>
+        </article>
+        <article class="case" id="biometric-atm">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Security illustration">
+  <defs>
+    <linearGradient id="cbio3-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+    <radialGradient id="cbio3-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="cbio3-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#cbio3-bg)"/>
+  <rect width="800" height="500" fill="url(#cbio3-grid)"/>
+  <rect width="800" height="500" fill="url(#cbio3-lt)"/>
+<path d="M370 270 A 30 34.5 0 0 1 430 270" fill="none" stroke="#fff" stroke-opacity="0.25" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 10"/><path d="M352 270 A 48 55.199999999999996 0 0 1 448 270" fill="none" stroke="#fff" stroke-opacity="0.31" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 10"/><path d="M334 270 A 66 75.89999999999999 0 0 1 466 270" fill="none" stroke="#fff" stroke-opacity="0.37" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10"/><path d="M316 270 A 84 96.6 0 0 1 484 270" fill="none" stroke="#fff" stroke-opacity="0.43" stroke-width="4" stroke-linecap="round" stroke-dasharray="13 10"/><path d="M298 270 A 102 117.3 0 0 1 502 270" fill="none" stroke="#fff" stroke-opacity="0.49" stroke-width="4" stroke-linecap="round" stroke-dasharray="16 10"/><path d="M280 270 A 120 138.0 0 0 1 520 270" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" stroke-dasharray="19 10"/><path d="M262 270 A 138 158.7 0 0 1 538 270" fill="none" stroke="#fff" stroke-opacity="0.61" stroke-width="4" stroke-linecap="round" stroke-dasharray="22 10"/><path d="M360 270 A 40 36.0 0 0 0 440 270" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round" stroke-dasharray="20 12"/><path d="M338 270 A 62 55.800000000000004 0 0 0 462 270" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round" stroke-dasharray="26 12"/><path d="M316 270 A 84 75.60000000000001 0 0 0 484 270" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round" stroke-dasharray="32 12"/><path d="M294 270 A 106 95.4 0 0 0 506 270" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round" stroke-dasharray="38 12"/><path d="M272 270 A 128 115.2 0 0 0 528 270" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round" stroke-dasharray="44 12"/><rect x="230" y="110" width="340" height="3" fill="#e0f2fe"><animate attributeName="y" values="110;420;110" dur="3s" repeatCount="indefinite"/></rect><rect x="230" y="110" width="340" height="40" fill="#e0f2fe" fill-opacity=".12"><animate attributeName="y" values="70;380;70" dur="3s" repeatCount="indefinite"/></rect><g transform="translate(120 440)"><circle r="12" fill="none" stroke="#fff" stroke-opacity=".5"/><path d="M-5 0 L-1 4 L6 -4" fill="none" stroke="#fff" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2;0.25;1" dur="4s" repeatCount="indefinite"/></path></g><g transform="translate(190 440)"><circle r="12" fill="none" stroke="#fff" stroke-opacity=".5"/><path d="M-5 0 L-1 4 L6 -4" fill="none" stroke="#fff" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.45;0.5;1" dur="4s" repeatCount="indefinite"/></path></g><g transform="translate(260 440)"><circle r="12" fill="none" stroke="#fff" stroke-opacity=".5"/><path d="M-5 0 L-1 4 L6 -4" fill="none" stroke="#fff" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.7;0.75;1" dur="4s" repeatCount="indefinite"/></path></g>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">04</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">SECURITY</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">Security app &middot; 2025</span>
+            <h2>Biometric ATM Authentication</h2>
+            <p class="lead">A Flask app combining password, face recognition with a liveness check, and WebAuthn fingerprint verification, with retry handling at each step.</p>
+            <dl><dt>Area</dt><dd>Web</dd><dt>Year</dt><dd>2025</dd></dl>
+            <ul class="tag-row"><li class="tag">Flask</li><li class="tag">Face recognition</li><li class="tag">WebAuthn</li></ul>
+          </div>
+        </article>
+        <article class="case" id="image-recognition">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Computer vision illustration">
+  <defs>
+    <linearGradient id="cima4-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <radialGradient id="cima4-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="cima4-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#cima4-bg)"/>
+  <rect width="800" height="500" fill="url(#cima4-grid)"/>
+  <rect width="800" height="500" fill="url(#cima4-lt)"/>
+<rect x="90" y="100" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.06"/><rect x="195" y="100" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.15"/><rect x="300" y="100" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.09"/><rect x="405" y="100" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.18"/><rect x="510" y="100" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.12"/><rect x="615" y="100" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.06"/><rect x="90" y="185" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.12"/><rect x="195" y="185" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.06"/><rect x="300" y="185" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.15"/><rect x="405" y="185" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.09"/><rect x="510" y="185" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.18"/><rect x="615" y="185" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.12"/><rect x="90" y="270" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.18"/><rect x="195" y="270" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.12"/><rect x="300" y="270" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.06"/><rect x="405" y="270" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.15"/><rect x="510" y="270" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.09"/><rect x="615" y="270" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.18"/><rect x="90" y="355" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.09"/><rect x="195" y="355" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.18"/><rect x="300" y="355" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.12"/><rect x="405" y="355" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.06"/><rect x="510" y="355" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.15"/><rect x="615" y="355" width="95" height="75" rx="6" fill="#fff" fill-opacity="0.09"/><rect x="300" y="180" width="200" height="160" fill="none" stroke="#e0f2fe" stroke-width="3"><animate attributeName="x" values="90;300;300;510;90" keyTimes="0;.3;.6;.85;1" dur="6s" repeatCount="indefinite"/><animate attributeName="y" values="100;180;180;270;100" keyTimes="0;.3;.6;.85;1" dur="6s" repeatCount="indefinite"/></rect>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">05</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">COMPUTER VISION</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">CodeAlpha internship &middot; 2024</span>
+            <h2>Image Recognition Model</h2>
+            <p class="lead">Built, trained and evaluated an image-recognition model in Python, from data preparation to held-out testing, with code and results published on GitHub for reproducibility.</p>
+            <dl><dt>Area</dt><dd>ML</dd><dt>Year</dt><dd>2024</dd></dl>
+            <ul class="tag-row"><li class="tag">Python</li><li class="tag">Image recognition</li><li class="tag">Held-out testing</li><li class="tag">GitHub</li></ul>
+          </div>
+        </article>
+        <article class="case" id="classification">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Classification illustration">
+  <defs>
+    <linearGradient id="ccla5-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#164e63"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <radialGradient id="ccla5-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="ccla5-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#ccla5-bg)"/>
+  <rect width="800" height="500" fill="url(#ccla5-grid)"/>
+  <rect width="800" height="500" fill="url(#ccla5-lt)"/>
+<circle cx="616" cy="143" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="638" cy="281" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.08s" repeatCount="indefinite"/></circle><circle cx="340" cy="231" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.16s" repeatCount="indefinite"/></circle><circle cx="562" cy="197" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.24s" repeatCount="indefinite"/></circle><circle cx="496" cy="227" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.32s" repeatCount="indefinite"/></circle><circle cx="550" cy="337" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="380" cy="175" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.48s" repeatCount="indefinite"/></circle><circle cx="546" cy="237" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.56s" repeatCount="indefinite"/></circle><circle cx="400" cy="215" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.64s" repeatCount="indefinite"/></circle><circle cx="206" cy="337" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.72s" repeatCount="indefinite"/></circle><circle cx="612" cy="291" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="354" cy="277" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.08s" repeatCount="indefinite"/></circle><circle cx="360" cy="163" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.16s" repeatCount="indefinite"/></circle><circle cx="606" cy="177" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.24s" repeatCount="indefinite"/></circle><circle cx="620" cy="299" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.32s" repeatCount="indefinite"/></circle><circle cx="426" cy="229" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="296" cy="263" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.48s" repeatCount="indefinite"/></circle><circle cx="238" cy="169" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.56s" repeatCount="indefinite"/></circle><circle cx="468" cy="379" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.64s" repeatCount="indefinite"/></circle><circle cx="386" cy="181" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.72s" repeatCount="indefinite"/></circle><circle cx="184" cy="143" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="214" cy="185" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.08s" repeatCount="indefinite"/></circle><circle cx="132" cy="259" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.16s" repeatCount="indefinite"/></circle><circle cx="538" cy="141" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.24s" repeatCount="indefinite"/></circle><circle cx="536" cy="311" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.32s" repeatCount="indefinite"/></circle><circle cx="574" cy="305" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="324" cy="159" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.48s" repeatCount="indefinite"/></circle><circle cx="386" cy="285" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.56s" repeatCount="indefinite"/></circle><circle cx="152" cy="331" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.64s" repeatCount="indefinite"/></circle><circle cx="422" cy="205" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.72s" repeatCount="indefinite"/></circle><circle cx="132" cy="215" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="218" cy="137" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.08s" repeatCount="indefinite"/></circle><circle cx="248" cy="159" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.16s" repeatCount="indefinite"/></circle><circle cx="358" cy="389" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.24s" repeatCount="indefinite"/></circle><circle cx="620" cy="311" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.32s" repeatCount="indefinite"/></circle><circle cx="458" cy="157" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="536" cy="311" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.48s" repeatCount="indefinite"/></circle><circle cx="302" cy="217" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.56s" repeatCount="indefinite"/></circle><circle cx="508" cy="335" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.64s" repeatCount="indefinite"/></circle><circle cx="338" cy="149" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.72s" repeatCount="indefinite"/></circle><circle cx="440" cy="275" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="318" cy="125" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.08s" repeatCount="indefinite"/></circle><circle cx="604" cy="359" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.16s" repeatCount="indefinite"/></circle><circle cx="546" cy="401" r="7" fill="#fff" fill-opacity=".45"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.24s" repeatCount="indefinite"/></circle><circle cx="416" cy="227" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.32s" repeatCount="indefinite"/></circle><circle cx="614" cy="289" r="7" fill="#e0f2fe" fill-opacity=".95"><animate attributeName="r" values="0;7;7" keyTimes="0;.2;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></circle><path d="M90 130 C 300 190, 500 240, 720 400" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 8"><animate attributeName="d" values="M90 330 C 300 190, 500 340, 720 200;M90 130 C 300 190, 500 240, 720 400;M90 130 C 300 190, 500 240, 720 400" keyTimes="0;.5;1" dur="5s" repeatCount="indefinite"/></path>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">06</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">CLASSIFICATION</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">CodSoft internship &middot; 2023</span>
+            <h2>Titanic and Iris Classification</h2>
+            <p class="lead">Classification models for Titanic survival and Iris species, with cleaned data, engineered features and models compared on standard metrics.</p>
+            <dl><dt>Area</dt><dd>ML</dd><dt>Year</dt><dd>2023</dd></dl>
+            <ul class="tag-row"><li class="tag">pandas</li><li class="tag">scikit-learn</li><li class="tag">Feature engineering</li></ul>
+          </div>
+        </article>
+        <article class="case" id="sales-forecasting">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Forecasting illustration">
+  <defs>
+    <linearGradient id="csal6-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <radialGradient id="csal6-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="csal6-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#csal6-bg)"/>
+  <rect width="800" height="500" fill="url(#csal6-grid)"/>
+  <rect width="800" height="500" fill="url(#csal6-lt)"/>
+<rect x="90" y="330" width="34" height="90" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;90;90" keyTimes="0;.35;1" dur="5s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="y" values="420;330;330" keyTimes="0;.35;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="142" y="300" width="34" height="120" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;120;120" keyTimes="0;.35;1" dur="5s" begin="0.06s" repeatCount="indefinite"/><animate attributeName="y" values="420;300;300" keyTimes="0;.35;1" dur="5s" begin="0.06s" repeatCount="indefinite"/></rect><rect x="194" y="315" width="34" height="105" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;105;105" keyTimes="0;.35;1" dur="5s" begin="0.12s" repeatCount="indefinite"/><animate attributeName="y" values="420;315;315" keyTimes="0;.35;1" dur="5s" begin="0.12s" repeatCount="indefinite"/></rect><rect x="246" y="270" width="34" height="150" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;150;150" keyTimes="0;.35;1" dur="5s" begin="0.18s" repeatCount="indefinite"/><animate attributeName="y" values="420;270;270" keyTimes="0;.35;1" dur="5s" begin="0.18s" repeatCount="indefinite"/></rect><rect x="298" y="280" width="34" height="140" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;140;140" keyTimes="0;.35;1" dur="5s" begin="0.24s" repeatCount="indefinite"/><animate attributeName="y" values="420;280;280" keyTimes="0;.35;1" dur="5s" begin="0.24s" repeatCount="indefinite"/></rect><rect x="350" y="245" width="34" height="175" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;175;175" keyTimes="0;.35;1" dur="5s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="420;245;245" keyTimes="0;.35;1" dur="5s" begin="0.3s" repeatCount="indefinite"/></rect><rect x="402" y="255" width="34" height="165" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;165;165" keyTimes="0;.35;1" dur="5s" begin="0.36s" repeatCount="indefinite"/><animate attributeName="y" values="420;255;255" keyTimes="0;.35;1" dur="5s" begin="0.36s" repeatCount="indefinite"/></rect><rect x="454" y="220" width="34" height="200" rx="4" fill="#fff" fill-opacity=".5"><animate attributeName="height" values="0;200;200" keyTimes="0;.35;1" dur="5s" begin="0.42s" repeatCount="indefinite"/><animate attributeName="y" values="420;220;220" keyTimes="0;.35;1" dur="5s" begin="0.42s" repeatCount="indefinite"/></rect><rect x="506" y="205" width="34" height="215" rx="4" fill="none" stroke="#e0f2fe" stroke-dasharray="5 5" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.45;.55;1" dur="5s" repeatCount="indefinite"/></rect><rect x="558" y="190" width="34" height="230" rx="4" fill="none" stroke="#e0f2fe" stroke-dasharray="5 5" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.45;.55;1" dur="5s" repeatCount="indefinite"/></rect><rect x="610" y="170" width="34" height="250" rx="4" fill="none" stroke="#e0f2fe" stroke-dasharray="5 5" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.45;.55;1" dur="5s" repeatCount="indefinite"/></rect><path d="M100 340 L690 160" stroke="#e0f2fe" stroke-width="3" stroke-dasharray="700" stroke-dashoffset="700"><animate attributeName="stroke-dashoffset" values="700;700;0;0" keyTimes="0;.35;.6;1" dur="5s" repeatCount="indefinite"/></path>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">07</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">FORECASTING</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">CodSoft internship &middot; 2023</span>
+            <h2>Sales Forecasting</h2>
+            <p class="lead">A regression model that forecasts sales, using train/test splits to catch overfitting before it reaches real numbers.</p>
+            <dl><dt>Area</dt><dd>ML</dd><dt>Year</dt><dd>2023</dd></dl>
+            <ul class="tag-row"><li class="tag">Regression</li><li class="tag">pandas</li><li class="tag">scikit-learn</li></ul>
+          </div>
+        </article>
+        <article class="case" id="help-center">
+          <div class="case-cover reveal"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Web + CI/CD illustration">
+  <defs>
+    <linearGradient id="chel7-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a44"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="chel7-lt" cx=".75" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="chel7-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#chel7-bg)"/>
+  <rect width="800" height="500" fill="url(#chel7-grid)"/>
+  <rect width="800" height="500" fill="url(#chel7-lt)"/>
+<path d="M140 200 H660" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle cx="140" cy="200" r="6" fill="#e0f2fe"><animate attributeName="cx" values="140;660" dur="3s" repeatCount="indefinite"/></circle><g transform="translate(140 200)"><circle r="38" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".6"><animate attributeName="fill-opacity" values=".1;.4;.1" dur="3s" begin="0s" repeatCount="indefinite"/></circle><text y="70" text-anchor="middle" fill="#fff" font-family="Manrope, sans-serif" font-size="18">Build</text></g><g transform="translate(400 200)"><circle r="38" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".6"><animate attributeName="fill-opacity" values=".1;.4;.1" dur="3s" begin="1s" repeatCount="indefinite"/></circle><text y="70" text-anchor="middle" fill="#fff" font-family="Manrope, sans-serif" font-size="18">Test</text></g><g transform="translate(660 200)"><circle r="38" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".6"><animate attributeName="fill-opacity" values=".1;.4;.1" dur="3s" begin="2s" repeatCount="indefinite"/></circle><text y="70" text-anchor="middle" fill="#fff" font-family="Manrope, sans-serif" font-size="18">Deploy</text></g><g transform="translate(150 330)"><rect width="150" height="110" rx="10" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/><rect x="18" y="22" width="80" height="10" rx="5" fill="#fff" fill-opacity=".7"/><rect x="18" y="46" width="114" height="6" rx="3" fill="#fff" fill-opacity=".35"/><rect x="18" y="62" width="96" height="6" rx="3" fill="#fff" fill-opacity=".35"/><rect x="18" y="78" width="106" height="6" rx="3" fill="#fff" fill-opacity=".35"/><animateTransform attributeName="transform" type="translate" values="150 350;150 330;150 330" keyTimes="0;.3;1" dur="4s" begin="0.0s" repeatCount="indefinite"/></g><g transform="translate(330 330)"><rect width="150" height="110" rx="10" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/><rect x="18" y="22" width="80" height="10" rx="5" fill="#fff" fill-opacity=".7"/><rect x="18" y="46" width="114" height="6" rx="3" fill="#fff" fill-opacity=".35"/><rect x="18" y="62" width="96" height="6" rx="3" fill="#fff" fill-opacity=".35"/><rect x="18" y="78" width="106" height="6" rx="3" fill="#fff" fill-opacity=".35"/><animateTransform attributeName="transform" type="translate" values="330 350;330 330;330 330" keyTimes="0;.3;1" dur="4s" begin="0.2s" repeatCount="indefinite"/></g><g transform="translate(510 330)"><rect width="150" height="110" rx="10" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/><rect x="18" y="22" width="80" height="10" rx="5" fill="#fff" fill-opacity=".7"/><rect x="18" y="46" width="114" height="6" rx="3" fill="#fff" fill-opacity=".35"/><rect x="18" y="62" width="96" height="6" rx="3" fill="#fff" fill-opacity=".35"/><rect x="18" y="78" width="106" height="6" rx="3" fill="#fff" fill-opacity=".35"/><animateTransform attributeName="transform" type="translate" values="510 350;510 330;510 330" keyTimes="0;.3;1" dur="4s" begin="0.4s" repeatCount="indefinite"/></g>
+  <text x="36" y="58" fill="#fff" fill-opacity=".85" font-family="Unbounded, sans-serif" font-size="22">08</text>
+  <text x="764" y="58" fill="#fff" fill-opacity=".6" font-family="Manrope, sans-serif" font-size="14" text-anchor="end" letter-spacing="3">WEB + CI/CD</text>
+</svg></div>
+          <div class="reveal" style="--d:.1s">
+            <span class="badge">WhatWork internship &middot; 2026</span>
+            <h2>Help Center and CI/CD Pipeline</h2>
+            <p class="lead">Set up the CI/CD pipeline that automatically builds and deploys the project, and building the company's help center from written requirements with a cross-border remote team.</p>
+            <dl><dt>Area</dt><dd>Web + Automation</dd><dt>Year</dt><dd>2026</dd></dl>
+            <ul class="tag-row"><li class="tag">CI/CD</li><li class="tag">Frontend</li><li class="tag">Remote team</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="wrap">
+        <h2 class="reveal">See the code.</h2>
+        <a class="btn btn-solid reveal" href="https://github.com/liliyom" target="_blank" rel="noopener">Open GitHub <span class="arrow">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Liliyom. Hunza, Pakistan, working remotely.</span>
+      <ul>
+        <li><a href="https://github.com/liliyom" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/liliyom30ba451aa" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:liliyoumkarim@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

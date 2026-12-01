@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Liliyom</title>
+  <meta name="description" content="Get in touch with Liliyom about roles, freelance projects or collaboration.">
+  <meta name="theme-color" content="#111a2e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=tech">
+  <link rel="icon" href="assets/liliyom.jpg">
+</head>
+<body class="">
+  <div class="curtain" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Liliyom<span>.</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" style="padding-bottom:14vh">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow reveal">Contact</p>
+          <h1 class="reveal">Let's work together</h1>
+          <p class="lead reveal" style="--d:.1s">Hiring for a machine learning or data role, or need a dashboard or web app built? Send me a message.</p>
+          <ul class="contact-list reveal" style="--d:.2s">
+            <li><small>Email</small><a href="mailto:liliyoumkarim@gmail.com">liliyoumkarim@gmail.com</a></li>
+            <li><small>GitHub</small><a href="https://github.com/liliyom" target="_blank" rel="noopener">github.com/liliyom</a></li>
+            <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/liliyom30ba451aa" target="_blank" rel="noopener">linkedin.com/in/liliyom</a></li>
+            <li><small>Location</small><span>Hunza, Pakistan (Remote)</span></li>
+          </ul>
+        </div>
+
+        <section class="reveal" style="--d:.2s" aria-labelledby="form-title">
+          <h2 id="form-title" style="font-size:1.6rem">Send a message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="topic">What is it about?</label>
+              <select id="topic" name="topic">
+                <option>Job opportunity</option>
+                <option>Freelance project</option>
+                <option>Collaboration</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <div><button class="btn btn-solid" type="submit">Send message <span class="arrow">&rarr;</span></button></div>
+            <p class="note">This opens your email app with the message filled in.</p>
+            <p class="thanks" id="thanks" role="status">Thanks! Your email app should open with your message ready to send.</p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Liliyom. Hunza, Pakistan, working remotely.</span>
+      <ul>
+        <li><a href="https://github.com/liliyom" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/liliyom30ba451aa" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:liliyoumkarim@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
